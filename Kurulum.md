@@ -1,5 +1,3 @@
-Webpos wiki sayfaları
-#Kurulum
 1. https://github.com/sabitertan/webpos/ bağlantısından webpos-master.zip dosyasını indirin.
 2. upload klasörünün içeriğini sitenizin ana dizinine yükleyin.
 3. webpos.ocmod.xml dosyasını Yönetim->Eklenti Yükle bağlantısını kullanarak yükleyin.
